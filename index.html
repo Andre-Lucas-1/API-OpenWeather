@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=], initial-scale=1.0">
+    <title>API - OpenWeather</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="box-large">
+                <input type="text" id="cidade" placeholder="Digite a Cidade">
+                <img src="assets/geographic.png" alt="pesquisa" id="img-pesquisa" onclick="pesquisarCidade()">
+            </div>
+                <h2 id="nome-cidade"></h2>
+                <h2 id="temperatura"></h2>
+                <h2 id="previsao"></h2>
+                <img src="assets/sun.png" alt="img-icon" id="img-icon">
+                <h2 id="umidade"></h2>
+                <h2 id="vento"></h2>
+        </div>
+    </main>
+</body>
+</html>
